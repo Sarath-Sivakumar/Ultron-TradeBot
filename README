@@ -1,0 +1,10 @@
+Hello this is Stocky a trader bot
+
+Stocky currently contains 4 main engines:
+1. HawkEye Engine (Keeps an eye on news topics we want).[Done(basic) TODO: Add more sources]
+2. Raven Engine (Fetches entire NSE instruments then checks and selects the best few for trading).
+3. Broker Engine (It is engine that does the trading)
+4. Data Engine (DB focused engine that helps with all operations related to DB and does the maintances too).
+
+How to make Exe
+<!-- https://stackoverflow.com/questions/41570359/how-can-i-convert-a-py-to-exe-for-python -->
