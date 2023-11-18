@@ -4,10 +4,11 @@ import asyncio
 
 class Launcher:
 
-    
+    hawk = None
+    data = None
 
     def __init__(self):
-        pass
+        hawk = hawkEyeInterface.hawkEyeInterface()
 
     def ui(self):
         pass

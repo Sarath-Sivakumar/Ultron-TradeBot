@@ -3,10 +3,10 @@ from distutils.core import setup
 setup(
     name='YourPackageName',
     version='1.0',
-    py_modules=['your_script'],
+    py_modules=['Launcher.py'],
     entry_points={
         'console_scripts': [
-            'your_script = your_script:main',
+            'Launcher = Launcher:main',
         ],
     },
     options={
