@@ -6,5 +6,5 @@ Stocky currently contains 4 main engines:
 3. Broker Engine (It is engine that does the trading)
 4. Data Engine (DB focused engine that helps with all operations related to DB and does the maintances too).
 
-How to make Exe
+How to make .exe
 <!-- https://stackoverflow.com/questions/41570359/how-can-i-convert-a-py-to-exe-for-python -->

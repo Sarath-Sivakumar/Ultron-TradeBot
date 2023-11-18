@@ -49,11 +49,11 @@ class liveNewsFetcher():
             #     asyncio.sleep(2)
 
     def setter(self):
-        self.rList.append(self.finalMJs)
-        self.rList.append(self.finalCJs)
-        self.rList.append(self.finalEJs)
-        self.rList.append(self.finalNJs)
-        self.rList.append(self.finalGJs)
+        self.rList.extend(self.finalMJs)
+        self.rList.extend(self.finalCJs)
+        self.rList.extend(self.finalEJs)
+        self.rList.extend(self.finalNJs)
+        self.rList.extend(self.finalGJs)
     
     async def fetchRawData(self):
         print("Fetching raw data")

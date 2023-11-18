@@ -14,5 +14,8 @@ class hawkEyeInterface:
     def terminate():
         hawkEyeInterface.liveNews.terminate()
     
-engine = hawkEyeInterface()
-print(f"Result: {asyncio.run(engine.fetch())}")
+# engine = hawkEyeInterface()
+# result = asyncio.run(engine.fetch())
+# print(f"Result: {result} Length:{len(result)}")
+
+# Execution time: 20.5 mins (5G - Almost)
