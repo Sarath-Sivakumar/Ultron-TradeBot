@@ -7,7 +7,7 @@ from fake_useragent import UserAgent
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 import json
-from HawkEyeEngine.proxyList import List
+from src.HawkEyeEngine.proxyList import List
 # from abc import ABC
 
 class SourceFetcher:

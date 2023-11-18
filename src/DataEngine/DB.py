@@ -56,12 +56,20 @@ class DB:
 #------------------------------------------------------------------
 # Fetch from-------------------------------------------------------
 
+    def getNewsByDate(self, date):
+        # YYYY-MM-DD format
+        return self.filterFetch(tableName=self.news, itemName=self.pubDate, filterData= date)
+
     def getAllNews(self):
             self.cursor.execute(f'SELECT * FROM {self.news}')
             return self.cursor.fetchall()
     
 #------------------------------------------------------------------
 # Utils------------------------------------------------------------
+    @staticmethod
+    def filterFetch(self, tableName, itemName, filterData):
+        self.cursor.execute(f'SELECT * FROM {tableName} WHERE {itemName} = ?', (filterData))
+        return self.cursor.fetchall()
 
     def redundancyCheck(self, tableName, checkItemName1, checkItemName2, checkItem1, checkItem2):
         # Check if the row already exists

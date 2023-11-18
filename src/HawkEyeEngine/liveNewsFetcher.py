@@ -1,5 +1,5 @@
-from HawkEyeEngine.sourceFetcher import SourceFetcher
-from HawkEyeEngine.analyzer import Analyzer
+from src.HawkEyeEngine.sourceFetcher import SourceFetcher
+from src.HawkEyeEngine.analyzer import Analyzer
 import json
 
 class liveNewsFetcher():
@@ -100,7 +100,8 @@ class liveNewsFetcher():
     async def jsonCleaner(self,J, tag):
         article = J
         finalJson:json = {}
-        finalJson['publishedDate'] = article['publishedDate']
+        date:str = article['publishedDate']
+        finalJson['publishedDate'] = date.split(" ")[0] # "2023-11-17 21:41:02" to "2023-11-17"
         finalJson['title'] = article['title']
         finalJson['tag'] = tag
         print(f"Fetching Article at:{article['url']}")

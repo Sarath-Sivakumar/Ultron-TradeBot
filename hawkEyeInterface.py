@@ -1,5 +1,4 @@
-import HawkEyeEngine.liveNewsFetcher as fetcher
-import asyncio
+import src.HawkEyeEngine.liveNewsFetcher as fetcher
 
 class hawkEyeInterface:
 
